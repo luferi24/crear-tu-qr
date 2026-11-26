@@ -1,0 +1,27 @@
+# Proyecto de Xcode generado con XcodeGen (https://github.com/yonaskolb/XcodeGen)
+# En la Mac:  brew install xcodegen  &&  cd ios  &&  xcodegen
+# Antes de generar, cambia "com.tunombre" por tu propio identificador.
+name: CrearTuQR
+options:
+  bundleIdPrefix: com.tunombre
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  CrearTuQR:
+    type: application
+    platform: iOS
+    sources:
+      - path: CrearTuQR
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tunombre.creartuqr
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Crear tu QR"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Para guardar tus códigos QR en Fotos."
