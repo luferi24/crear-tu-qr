@@ -1,0 +1,16 @@
+{
+  "name": "Crear tu QR",
+  "short_name": "Crear tu QR",
+  "description": "Crea códigos QR gratis para enlaces, WiFi, WhatsApp, email, teléfono y SMS.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#161616",
+  "theme_color": "#161616",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
