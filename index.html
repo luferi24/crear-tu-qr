@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Crea códigos QR gratis para enlaces, WiFi, WhatsApp, email, teléfono y SMS. Sin registro.">
+<!-- ADSENSE: cuando Google te apruebe, quita las marcas de comentario y cambia ca-pub-XXXXXXXXXXXXXXXX por tu ID de editor.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crear tu QR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--soft:#f4f3f0;--text:#161616;--muted:#6a6a66;--line:#e2e1dc;--btn:#161616;--btn-t:#ffffff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101010;--soft:#1a1a19;--text:#f3f2ee;--muted:#a09f98;--line:#2e2e2b;--btn:#f3f2ee;--btn-t:#101010}}
+:root[data-theme="dark"]{--bg:#101010;--soft:#1a1a19;--text:#f3f2ee;--muted:#a09f98;--line:#2e2e2b;--btn:#f3f2ee;--btn-t:#101010}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Figtree,"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:400;font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
+/* barra superior, como el aviso de envío gratis */
+.bar{background:var(--btn);color:var(--btn-t);text-align:center;font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:9px 14px}
+.top{display:flex;justify-content:center;padding:22px 0 18px;border-bottom:1px solid var(--line)}
+.logo{font-weight:700;font-size:1.35rem;letter-spacing:-.02em;text-decoration:none}
+.logo i{font-style:normal;font-weight:500;opacity:.55}
+/* enlaces tipo “Shop Women’s”: texto subrayado en mayúsculas */
+.cta{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-bottom:2px solid currentColor;padding-bottom:3px;margin:0 14px;transition:opacity .3s}
+.cta:hover{opacity:.55}
+/* hero centrado */
+.hero{background:var(--soft);text-align:center;padding:clamp(64px,13vw,140px) 22px}
+.hero small{display:block;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+h1{font-weight:700;font-size:clamp(2.3rem,7.5vw,4.6rem);line-height:1.04;letter-spacing:-.035em;margin:0 auto 20px;max-width:15ch}
+.lead{max-width:440px;margin:0 auto 30px;color:var(--muted);font-size:1.05rem}
+/* anuncios como “touts” */
+.ad{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--soft);color:var(--muted);font-size:.8rem;text-align:center;margin:clamp(30px,6vw,60px) auto;width:100%}
+.ad b{font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase}
+.ad.top1,.ad.bot{min-height:100px;max-width:728px}.ad.mid{min-height:250px;max-width:336px}
+/* estudio */
+.sec-title{font-size:clamp(1.5rem,4vw,2.1rem);font-weight:700;letter-spacing:-.025em;margin:0 0 6px}
+.sec-sub{color:var(--muted);margin:0 0 26px}
+.studio{display:grid;gap:clamp(30px,5vw,64px);padding:clamp(36px,6vw,70px) 0 10px}
+@media(min-width:840px){.studio{grid-template-columns:1.1fr .9fr;align-items:start}.stage{position:sticky;top:calc(20px + env(safe-area-inset-top,0px))}}
+.tabs{position:relative;display:flex;gap:24px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin-bottom:6px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;border:0;background:none;color:var(--muted);padding:12px 0;font:600 .78rem Figtree,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:color .3s}
+.tabs button:hover,.tabs button.on{color:var(--text)}
+.ind{position:absolute;bottom:-1px;height:2px;background:var(--text);transition:left .4s ease,width .4s ease}
+#fields{animation:fade .5s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+label{display:block;font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin:22px 0 8px}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:2px;background:var(--bg);color:var(--text);font:400 1rem Figtree,sans-serif;outline:none;transition:border-color .3s}
+input:focus,select:focus,textarea:focus{border-color:var(--text)}
+textarea{min-height:92px;resize:vertical}
+::placeholder{color:var(--muted);opacity:.6}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+input[type=color]{padding:3px;height:48px;cursor:pointer}
+/* tarjeta del QR */
+.stage{background:var(--soft);padding:clamp(24px,4vw,40px);text-align:center}
+.stage h2{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0 0 20px}
+#qr{display:inline-block;background:#fff;padding:16px;line-height:0;min-height:60px;min-width:60px;box-shadow:0 1px 0 var(--line),0 24px 48px -30px rgba(0,0,0,.4)}
+#qr img,#qr canvas{display:block;max-width:100%;height:auto}
+#qr.pop{animation:pop .6s ease}
+@keyframes pop{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+#msg{margin:20px 0 4px;font-weight:600}
+.hint{color:var(--muted);font-size:.82rem;max-width:300px;margin:0 auto}
+/* beneficios con iconos */
+.perks{text-align:center;padding:clamp(44px,8vw,90px) 0 clamp(20px,4vw,40px)}
+.perk-grid{display:grid;gap:32px;margin-top:34px}
+@media(min-width:720px){.perk-grid{grid-template-columns:repeat(3,1fr)}}
+.perk svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.perk h3{margin:0 0 4px;font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.perk p{margin:0 auto;max-width:280px;color:var(--muted);font-size:.93rem}
+/* cierre */
+.close{background:var(--soft);text-align:center;padding:clamp(48px,9vw,96px) 22px;margin-top:clamp(20px,4vw,40px)}
+.close h2{font-size:clamp(1.8rem,5vw,3rem);font-weight:700;letter-spacing:-.03em;margin:0 0 20px;line-height:1.1}
+footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:26px 0 38px;color:var(--muted);font-size:.75rem;letter-spacing:.06em}
+footer nav a{color:inherit;margin-left:18px;text-decoration:none}footer nav a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="bar">Gratis · Sin registro · Todo se genera en tu dispositivo</div>
+<div class="wrap"><div class="top"><a class="logo" href="#">Crear tu <i>QR</i></a></div></div>
+
+<section class="hero">
+  <small class="rv">Para compartir sin complicaciones</small>
+  <h1 class="rv" style="--d:.08s">Códigos QR para lo que vale la pena compartir.</h1>
+  <p class="lead rv" style="--d:.16s">Elige qué quieres compartir y tu código aparece al instante.</p>
+  <div class="rv" style="--d:.24s"><a class="cta" href="#crear">Crear mi QR</a><a class="cta" href="#como">Cómo funciona</a></div>
+</section>
+
+<div class="wrap">
+  <div class="ad top1 rv"><!-- ADSENSE: pega aquí tu bloque <ins class="adsbygoogle">…</ins> y borra el texto de relleno --><b>Publicidad</b><span>Espacio para anuncio · 728×90</span></div>
+
+  <main class="studio" id="crear">
+    <section class="rv">
+      <h2 class="sec-title">Elige y escribe</h2>
+      <p class="sec-sub">Selecciona el tipo de código y completa los datos.</p>
+      <div class="tabs" id="tabs"><i class="ind" id="ind"></i></div>
+      <div id="fields"></div>
+      <div class="row">
+        <div><label for="fg">Color</label><input type="color" id="fg" value="#000000"></div>
+        <div><label for="size">Tamaño</label>
+          <select id="size"><option value="180">Pequeño</option><option value="256" selected>Mediano</option><option value="320">Grande</option></select></div>
+      </div>
+    </section>
+
+    <section class="stage rv" style="--d:.12s">
+      <h2>Tu código</h2>
+      <div id="qr"></div>
+      <div id="msg">Escribe algo para comenzar.</div>
+      <p class="hint">Para guardarlo, mantén pulsada la imagen (o clic derecho) y elige “Guardar imagen”.</p>
+    </section>
+  </main>
+
+  <div class="ad mid rv"><!-- ADSENSE: pega aquí tu bloque <ins class="adsbygoogle">…</ins> y borra el texto de relleno --><b>Publicidad</b><span>Espacio para anuncio · 300×250</span></div>
+
+  <section class="perks" id="como">
+    <h2 class="sec-title rv">Todo lo bueno, sin esfuerzo.</h2>
+    <div class="perk-grid">
+      <div class="perk rv"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Privado</h3><p>Tu contenido nunca sale de tu dispositivo.</p></div>
+      <div class="perk rv" style="--d:.08s"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><h3>Preciso</h3><p>Se lee a la primera, en pantalla o impreso.</p></div>
+      <div class="perk rv" style="--d:.16s"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><h3>Instantáneo</h3><p>Escribes y el código aparece, sin pasos extra.</p></div>
+    </div>
+  </section>
+
+  <div class="ad bot rv"><!-- ADSENSE: pega aquí tu bloque <ins class="adsbygoogle">…</ins> y borra el texto de relleno --><b>Publicidad</b><span>Espacio para anuncio · 728×90</span></div>
+</div>
+
+<section class="close">
+  <h2 class="rv">Tu QR te está esperando.</h2>
+  <div class="rv" style="--d:.1s"><a class="cta" href="#crear">Empezar ahora</a></div>
+</section>
+<div class="wrap"><footer><span>Crear tu QR</span><nav><a href="acerca-de.html">Acerca de</a><a href="privacidad.html">Privacidad</a><a href="contacto.html">Contacto</a></nav></footer></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const TYPES={
+ url:{n:"Enlace",f:[["v","Enlace o texto","textarea","https://ejemplo.com"]],b:d=>d.v},
+ wifi:{n:"WiFi",f:[["ssid","Nombre de la red","input",""],["pass","Contraseña","input",""],["sec","Seguridad","select",["WPA","WEP","nopass"]]],
+  b:d=>d.ssid?`WIFI:T:${d.sec};S:${d.ssid};P:${d.pass};;`:""},
+ wa:{n:"WhatsApp",f:[["tel","Número con código de país","input","521234567890"],["txt","Mensaje (opcional)","textarea",""]],
+  b:d=>d.tel?`https://wa.me/${d.tel.replace(/\D/g,"")}${d.txt?"?text="+encodeURIComponent(d.txt):""}`:""},
+ mail:{n:"Email",f:[["to","Correo","input","nombre@correo.com"],["sub","Asunto","input",""],["body","Mensaje","textarea",""]],
+  b:d=>d.to?`mailto:${d.to}?subject=${encodeURIComponent(d.sub)}&body=${encodeURIComponent(d.body)}`:""},
+ tel:{n:"Teléfono",f:[["tel","Número","input","+521234567890"]],b:d=>d.tel?`tel:${d.tel}`:""},
+ sms:{n:"SMS",f:[["tel","Número","input",""],["txt","Mensaje","textarea",""]],b:d=>d.tel?`SMSTO:${d.tel}:${d.txt}`:""}
+};
+let cur="url",last="";
+const $=id=>document.getElementById(id);
+function moveInd(){const on=document.querySelector("#tabs .on");if(!on)return;$("ind").style.left=on.offsetLeft+"px";$("ind").style.width=on.offsetWidth+"px"}
+function tabs(){
+ document.querySelectorAll("#tabs button").forEach(b=>b.remove());
+ Object.entries(TYPES).forEach(([k,t])=>{
+  const b=document.createElement("button");b.textContent=t.n;b.className=k===cur?"on":"";
+  b.onclick=()=>{cur=k;document.querySelectorAll("#tabs button").forEach(x=>x.className=x===b?"on":"");moveInd();fields();gen()};
+  $("tabs").appendChild(b)});
+ moveInd();
+}
+function fields(){
+ const box=$("fields");box.innerHTML="";
+ TYPES[cur].f.forEach(([id,lab,kind,ph])=>{
+  const l=document.createElement("label");l.textContent=lab;l.htmlFor="f_"+id;box.appendChild(l);
+  let el;
+  if(kind==="select"){el=document.createElement("select");ph.forEach(o=>{const op=document.createElement("option");op.value=o;op.textContent=o==="nopass"?"Sin contraseña":o;el.appendChild(op)})}
+  else{el=document.createElement(kind);el.placeholder=ph}
+  el.id="f_"+id;el.addEventListener("input",gen);el.addEventListener("change",gen);box.appendChild(el)});
+ box.style.animation="none";void box.offsetWidth;box.style.animation="";
+}
+function gen(){
+ const d={};TYPES[cur].f.forEach(([id])=>d[id]=$("f_"+id).value.trim());
+ const data=TYPES[cur].b(d),s=+$("size").value,key=data+"|"+s+"|"+$("fg").value;
+ if(key===last)return;last=key;
+ $("qr").innerHTML="";$("qr").classList.remove("pop");
+ if(!data){$("msg").textContent="Escribe algo para comenzar.";return}
+ try{
+  new QRCode($("qr"),{text:data,width:s,height:s,colorDark:$("fg").value,colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});
+  void $("qr").offsetWidth;$("qr").classList.add("pop");
+  $("msg").textContent="Listo. Escanéalo con tu cámara.";
+ }catch(e){$("msg").textContent="Demasiado largo para un QR. Acórtalo."}
+}
+$("fg").addEventListener("input",gen);$("size").addEventListener("change",gen);
+tabs();fields();gen();
+addEventListener("resize",moveInd);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(moveInd);
+try{
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+ document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+}catch(e){document.querySelectorAll(".rv").forEach(el=>el.classList.add("in"))}
+</script>
+</body>
+</html>
